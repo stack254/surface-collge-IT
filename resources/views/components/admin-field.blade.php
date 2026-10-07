@@ -1,0 +1,4 @@
+@props(['name','label','type'=>'text','value'=>null,'required'=>false,'id'=>null])
+@php($fieldId = $id ?? $name)
+@php($oldKey = str_replace(']', '', str_replace('[', '.', $name)))
+<div class="admin-field"><label for="{{ $fieldId }}">{{ $label }} @if($required)<span aria-hidden="true">*</span>@endif</label>@if($type==='textarea')<textarea id="{{ $fieldId }}" name="{{ $name }}" @required($required) {{ $attributes }}>{{ old($oldKey,$value) }}</textarea>@else<input id="{{ $fieldId }}" name="{{ $name }}" type="{{ $type }}" value="{{ $type==='password' ? '' : old($oldKey,$value) }}" @required($required) {{ $attributes }}>@endif @error($name)<p class="field-error">{{ $message }}</p>@enderror</div>

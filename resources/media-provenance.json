@@ -1,0 +1,18 @@
+{
+  "generator": "Built-in image_gen",
+  "assets": [
+    {
+      "path": "public/images/students-collaborating.png",
+      "prompt": "Use case: photorealistic-natural. Asset type: editorial website hero photograph for Surface College of IT, a sample Kenyan IT college. Create one landscape 3:2 photograph of three adult Kenyan students, two women and one man aged 20-28, collaborating around a silver laptop at a warm oak worktable in a modest contemporary computer learning studio. One woman foreground in muted ochre shirt, another in cream shirt, man in navy, focused candid expressions, naturally looking at the laptop, not at camera. Realistic East African features, natural skin texture, imperfect everyday clothing, authentic documentary photography, soft window daylight from the left, subdued pale blue-gray walls, warm amber accents, notebooks and a pen, background softly blurred. Frame waist-up from across the desk at eye level, enough context of the room, natural off-center composition. Shot like a 35mm editorial photograph, subtle film grain, restrained color grading, realistic hands and laptop geometry. No text, no logos, no watermarks, no graduation gowns, no futuristic holograms, no glossy stock-photo posing, no plastic skin, no excessive bokeh. This depicts an illustrative learning scene, not an actual campus.",
+      "web_asset": "public/images/students-collaborating.webp",
+      "encoding": "WebP quality 85; original dimensions and composition preserved"
+    },
+    {
+      "path": "public/images/practical-workspace.png",
+      "prompt": "Use case: photorealistic-natural. Create a single landscape 3:2 editorial photograph for an IT college website: close, slightly overhead candid view of a real oak study desk by a large window, one open dark laptop with softly out-of-focus code on its screen (no readable text), handwritten notebook with indistinct marks, pencil, muted amber ceramic cup. At the edge of the frame, the natural hand and forearm of a Black adult student in a cream cotton sleeve rests by the keyboard. Quiet contemporary learning studio, soft blue-gray background, warm daylight, tactile wood, imperfect everyday details. Authentic 50mm documentary photography, subtle grain, realistic material textures, restrained warm/cool balance, no glossy CGI, no staged tech advertising, no futuristic graphics, no logos, no watermarks. Useful crop with desk and laptop filling most of frame. Illustrative scene, not an actual college campus.",
+      "web_asset": "public/images/practical-workspace.webp",
+      "encoding": "WebP quality 85; original dimensions and composition preserved"
+    }
+  ],
+  "usage": "Illustrative AI-generated scenes. Not photographs of actual students or premises."
+}

@@ -1,0 +1,18 @@
+{
+  "generator": "Built-in image_gen",
+  "assets": [
+    {
+      "path": "public/images/business-idea.png",
+      "web_asset": "public/images/business-idea.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: editorial story photograph for a Kenyan IT college sample website. Landscape 3:2 authentic documentary photograph of an adult Kenyan woman around 32, short natural hair, wearing a muted rust blouse, at a small creative worktable in a modest light-filled stationery or handmade-goods studio. She is naturally concentrating on a laptop while holding a simple cream packaging sample; a few unbranded kraft paper boxes and blank printed color swatches lie on the table. Calm expression, candid unposed moment, no looking at camera. Soft side-window daylight, tactile real wood, pale blue-gray walls, ochre and warm cream details. Shot on 35mm lens, genuine skin texture and everyday details, restrained editorial photography. Compose with woman slightly right of center and visible hands and notebook, not a stock-photo smile. No legible words, brands, watermarks, exaggerated success symbolism, holograms, plastic skin or CGI. The scene is illustrative, not a photograph of an actual enrolled student.",
+      "encoding": "WebP quality 85; original dimensions and composition preserved"
+    },
+    {
+      "path": "public/images/first-website.png",
+      "web_asset": "public/images/first-website.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: editorial learning-story photograph for Surface College of IT sample website. Landscape 3:2 natural documentary photograph of a young adult Kenyan man about 24, wearing a soft navy overshirt over a cream tee, seated at a modest wooden desk in a bright shared study room. He is showing a laptop screen with indistinct blocks suggesting a simple website to an adult Kenyan woman classmate in a muted olive shirt; they are discussing the work, relaxed and focused, tiny authentic smile of discovery, not looking at camera. Photograph from slightly over the classmate's shoulder, man visible left of center, laptop lower middle, whiteboard in background with faint unreadable simple wireframe rectangles. Soft afternoon daylight, pale blue-gray walls, warm amber small desk lamp, real everyday notebooks. 35mm documentary lens, credible anatomy and skin texture, subdued real color, candid non-staged mood. No readable text, logos, badges, watermarks, holograms, fake graduation or employment claims, glossy stock photography or plastic skin. This is an illustrative imagined learning scene, not actual students.",
+      "encoding": "WebP quality 85; original dimensions and composition preserved"
+    }
+  ],
+  "usage": "Illustrative imagined learning stories and generated scenes, not actual alumni experiences."
+}
